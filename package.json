@@ -1,0 +1,31 @@
+{
+  "name": "agileflow",
+  "version": "1.0.0",
+  "description": "AgileFlow sprint collaboration and coordinator oversight demo",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "build": "vite build",
+    "start": "node server.mjs",
+    "test:browser": "playwright test",
+    "dev": "node server.mjs --dev"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=24.16.0"
+  },
+  "dependencies": {
+    "@stomp/stompjs": "^7.5.0",
+    "bcryptjs": "^3.0.3",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.5.0",
+    "pdfkit": "^0.21.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "ws": "^8.23.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "vite": "^8.4.0"
+  }
+}
